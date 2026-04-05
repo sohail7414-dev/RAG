@@ -44,7 +44,7 @@ This project is a **Retrieval-Augmented Generation (RAG)** system built using a 
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/RAG.git
+git clone https://github.com/sohail9393-dev/RAG.git
 cd RAG
 ```
 
